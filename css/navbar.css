@@ -1,0 +1,233 @@
+
+            
+            #header {
+                position:fixed;
+                z-index: 10000;
+                top: 0;
+                left: 0;
+                right: 0;
+                background-color:white;
+            }
+            
+            @font-face { font-family: pirulen; src: url('fonts/pirulenrg.otf'); }
+            
+            .pirulen {
+                font-family: pirulen;
+                font-size:45px;
+                color: #F36C23;
+            }
+            
+            .logotitlenav {
+                float:left;
+                margin-top:10px;
+                margin-bottom:-10px;
+                margin-left: 0 auto;
+                margin-right:0 auto;
+                background-color:;
+                width:25%;
+            }
+            
+            .jacklogo {
+                height:16%;
+                width:16%;
+                margin-right:-8px;
+                margin-top:-6px;
+            }
+            
+            /* New Navbar Styles */
+            .new-navbar {
+                background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+                box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                z-index: 10000;
+                padding: 0;
+            }
+            
+            .navbar-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 30px;
+                max-width: 1200px;
+                margin: 0 auto;
+                border-bottom: 1px solid #e9ecef;
+            }
+            
+            .navbar-brand {
+                display: flex;
+                align-items: center;
+            }
+            
+            .navbar-brand a {
+                display: flex;
+                align-items: center;
+                text-decoration: none;
+                color: #333;
+            }
+            
+            .logo-img {
+                height: 50px;
+                width: auto;
+                margin-right: 15px;
+            }
+            
+            .company-name {
+                font-family: 'Roboto Slab', serif;
+                font-size: 24px;
+                font-weight: 700;
+                color: #F36C23;
+            }
+            
+            .contact-info {
+                display: flex;
+                gap: 30px;
+                align-items: center;
+            }
+            
+            .contact-item {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 14px;
+                color: #666;
+            }
+            
+            .contact-item i {
+                color: #ff8000;
+                font-size: 16px;
+            }
+            
+            .mobile-menu-toggle {
+                display: none;
+                flex-direction: column;
+                cursor: pointer;
+                gap: 4px;
+            }
+            
+            .mobile-menu-toggle span {
+                width: 25px;
+                height: 3px;
+                background-color: #ff8000;
+                transition: all 0.3s ease;
+            }
+            
+            .navbar-menu {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0 30px 15px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            
+            .nav-links {
+                display: flex;
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                gap: 40px;
+            }
+            
+            .nav-link {
+                text-decoration: none;
+                color: #333;
+                font-family: 'Roboto Slab', serif;
+                font-weight: 600;
+                font-size: 16px;
+                text-transform: uppercase;
+                padding: 10px 0;
+                position: relative;
+                transition: all 0.3s ease;
+            }
+            
+            .nav-link:hover,
+            .nav-link.active {
+                color: #ff8000;
+            }
+            
+            .nav-link::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 0;
+                height: 3px;
+                background: linear-gradient(90deg, #ff8000, #F36C23);
+                transition: width 0.3s ease;
+            }
+            
+            .nav-link:hover::after,
+            .nav-link.active::after {
+                width: 100%;
+            }
+            
+            .partner-logo img {
+                height: 40px;
+                width: auto;
+                transition: transform 0.3s ease;
+            }
+            
+            .partner-logo img:hover {
+                transform: scale(1.05);
+            }
+            
+            /* Mobile Responsive */
+            @media (max-width: 768px) {
+                .navbar-container {
+                    padding: 15px 20px;
+                }
+                
+                .contact-info {
+                    display: none;
+                }
+                
+                .mobile-menu-toggle {
+                    display: flex;
+                }
+                
+                .company-name {
+                    font-size: 20px;
+                }
+                
+                .navbar-menu {
+                    flex-direction: column;
+                    gap: 20px;
+                    padding: 20px;
+                }
+                
+                .nav-links {
+                    flex-direction: column;
+                    gap: 20px;
+                    text-align: center;
+                    width: 100%;
+                }
+                
+                .partner-logo {
+                    margin-top: 10px;
+                }
+            }
+            
+            @media (max-width: 480px) {
+                .navbar-container {
+                    padding: 12px 15px;
+                }
+                
+                .logo-img {
+                    height: 40px;
+                }
+                
+                .company-name {
+                    font-size: 18px;
+                }
+                
+                .nav-links {
+                    gap: 15px;
+                }
+                
+                .nav-link {
+                    font-size: 14px;
+                }
+            }

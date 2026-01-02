@@ -1,0 +1,932 @@
+/*
+Jack's Equipment Company - Main Stylesheet
+Consolidated from multiple files to remove duplication
+*/
+
+/* Google Fonts */
+@import url(https://fonts.googleapis.com/css?family=Roboto+Slab:400,700,300,100);
+@import url(https://fonts.googleapis.com/css?family=Lato:400,100,100italic,300,300italic,400italic,700,700italic,900,900italic);
+@import url(https://fonts.googleapis.com/css?family=Raleway:400,100,200,300,500,600,700,800,900);
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700italic,700,800,800italic);
+@import url(https://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900,900italic);
+
+/* Custom Fonts */
+@font-face {
+    font-family: pirulen;
+    src: url("fonts/pirulenrg.otf") format("opentype");
+}
+
+@font-face {
+    font-family: pirulen;
+    font-weight: bold;
+    src: url("fonts/pirulenrg/otf.otf") format("opentype");
+}
+
+.pirulen {
+    font-family: pirulen;
+}
+
+/* UNIVERSAL CODE */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.alignleft {
+    float: left;
+    margin-right: 15px;
+}
+
+.alignright {
+    float: right;
+    margin-left: 15px;
+}
+
+.aligncenter {
+    display: block;
+    margin: 0 auto;
+}
+
+.floatleft {
+    float: left;
+}
+
+.floatright {
+    float: right;
+}
+
+.fix {
+    overflow: hidden;
+}
+
+.clear {
+    clear: both;
+}
+
+.container {
+    transition: all 0.9s ease 0s;
+    -webkit-transition: all 0.9s ease 0s;
+    -moz-transition: all 0.9s ease 0s;
+    -o-transition: all 0.9s ease 0s;
+    -ms-transition: all 0.9s ease 0s;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+a,
+a:hover,
+a:focus,
+a:visited {
+    text-decoration: none !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#front-pic {
+    width: 100%;
+    max-height: 500px;
+}
+
+html {
+    height: 100%;
+}
+
+/* Remove chrome Input Field's Unwanted Yellow Background Color */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 100px white inset !important;
+}
+
+/* Input focus color removed */
+:focus {
+    outline: -webkit-focus-ring-color auto 0px;
+}
+
+/* Bootstrap Form Control Focus */
+.form-control:focus {
+    border-color: #fff;
+    border: 0px;
+    outline: 0;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+.zero_mp {
+    padding: 0;
+    margin: 0;
+}
+
+.margin_btm {
+    margin-bottom: 0px !important;
+}
+
+.sections {
+    padding: 80px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.min-spacing {
+    padding: 50px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+/* HEADER STYLES */
+#header .top_header {
+    min-height: 50px;
+    background: #FBFBFB;
+    border-bottom: 2px solid #000000;
+    padding-top: 15px;
+}
+
+#header .top_header .address {
+    border-right: 1px solid #ff8000;
+}
+
+#header .top_header .address p {
+    font-size: 12px;
+    padding-top: 2px;
+    color: #646464;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#header .top_header .phone p {
+    color: #646464;
+    font-size: 12px;
+    font-family: 'Open Sans', sans-serif;
+    padding-top: 1px;
+    display: inline-block;
+}
+
+#header .top_header .address p:hover {
+    color: #ff8000;
+}
+
+#header .top_header .phone p:hover {
+    color: #ff8000;
+}
+
+#header .top_header .address i,
+#header .top_header .phone i {
+    padding: 3px 5px;
+    font-size: 15px;
+}
+
+#header .top_header .social_icon i {
+    padding: 0 5px;
+    color: #787878;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+#header .top_header .social_icon i:hover {
+    color: #43A906;
+}
+
+#header .header_menu {
+    min-height: 80px;
+    border-bottom: 1px solid #000000;
+    z-index: 9999;
+}
+
+#header .header_menu .navbar {
+    border: 0px solid transparent;
+    background-color: red;
+}
+
+#header .header_menu .navbar-default {
+    background-color: rgba(255, 255, 255, 0);
+    border-color: rgba(255, 255, 255, 0);
+}
+
+#header .header_menu .navbar-default .navbar-nav>.active>a,
+#header .header_menu .navbar-default .navbar-nav>.active>a:focus,
+#header .header_menu .navbar-default .navbar-nav>.active>a:hover {
+    background-color: #ff8000;
+    border-radius: 8px;
+}
+
+#header .header_menu .main_menu {
+    padding-top: 20px;
+}
+
+#header .header_menu ul.main_menu li a {
+    color: #393939;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: 'Roboto Slab', serif;
+}
+
+#header .header_menu ul.main_menu li a:hover {
+    color: #ff8000;
+}
+
+#header .header_menu ul.main_menu li.active a {
+    color: #ff8000;
+}
+
+#header .header_menu ul.main_menu li,
+#header .header_menu ul.main_menu li.active a {
+    display: inline-block;
+    position: relative;
+}
+
+#header .header_menu ul.main_menu li:after {
+    content: '';
+    display: block;
+    margin: auto;
+    height: 3px;
+    width: 0px;
+    background: transparent;
+    transition: width .5s ease, background-color .5s ease;
+    margin-top: 6px;
+}
+
+#header .header_menu ul.main_menu li:hover:after,
+#header .header_menu ul.main_menu li.active:after {
+    width: 90%;
+    background: #ff8000;
+}
+
+/* Custom Logo Styles */
+.logotitlenav {
+    float: left;
+    margin-top: 10px;
+    margin-bottom: -10px;
+    margin-left: 0 auto;
+    margin-right: 0 auto;
+    width: 25%;
+}
+
+.jacklogo {
+    height: 16%;
+    width: 16%;
+    margin-right: -8px;
+    margin-top: -6px;
+}
+
+#header {
+    position: fixed;
+    z-index: 10000;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+}
+
+/* SLIDER STYLES */
+#slider {
+    min-height: 290px;
+}
+
+#slider .slider_text {
+    padding-bottom: 13%;
+}
+
+#slider .slider_text h2 {
+    font-size: 52px;
+    padding: 10px 0;
+    font-weight: 600;
+    font-family: 'Lato', sans-serif;
+    text-transform: uppercase;
+}
+
+#slider .slider_text h3 {
+    font-size: 45px;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+    padding: 10px 0;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+#slider .slider_text h4 {
+    font-size: 17px;
+    padding-bottom: 100px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    color: #fff;
+}
+
+#slider .slider_text a.custom_btn {
+    font-size: 14px;
+    color: #fff;
+    padding: 15px 25px;
+    background: #ff8000;
+    border-radius: 2px;
+    margin-bottom: 30px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+#slider .slider_overlay {
+    position: relative;
+}
+
+#slider .slider_overlay:after {
+    position: absolute;
+    content: "";
+    background: rgba(0, 0, 0, 0.3);
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Slider Fade In Effects */
+.carousel-fade .carousel-inner .item {
+    -webkit-transition-property: opacity;
+    transition-property: opacity;
+}
+
+.carousel-fade .carousel-inner .item,
+.carousel-fade .carousel-inner .active.left,
+.carousel-fade .carousel-inner .active.right {
+    opacity: 0;
+}
+
+.carousel-fade .carousel-inner .active,
+.carousel-fade .carousel-inner .next.left,
+.carousel-fade .carousel-inner .prev.right {
+    opacity: 1;
+}
+
+.carousel-fade .carousel-inner .next,
+.carousel-fade .carousel-inner .prev,
+.carousel-fade .carousel-inner .active.left,
+.carousel-fade .carousel-inner .active.right {
+    left: 0;
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+}
+
+.carousel-fade .carousel-control {
+    z-index: 2;
+}
+
+#slider .carousel-indicators {
+    bottom: 70px;
+}
+
+/* WELCOME SECTION */
+#welcome {
+    min-height: 350px;
+    background: #fff;
+    padding: 80px 0;
+    background-position: relative;
+    background-repeat: repeat;
+    background-size: cover;
+}
+
+.wel_header {
+    text-align: center;
+    color: #222222;
+    padding-top: 0;
+}
+
+.wel_header h2 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding-bottom: 25px;
+    font-family: 'Roboto Slab', serif !important;
+    color: #222222;
+}
+
+.wel_header p {
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#welcome .single_item {
+    padding-top: 30px;
+    text-align: center;
+}
+
+#welcome .welcome_icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    text-align: center;
+    margin: 0 auto;
+    border: 1px solid #ff8000;
+    transition: .7s;
+}
+
+#welcome .welcome_icon:hover {
+    background-color: #ff8000;
+}
+
+#welcome .welcome_icon i {
+    margin-top: 25%;
+    font-size: 50px;
+    transition: .7s;
+}
+
+#welcome .item_list h4 {
+    padding: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 18px;
+    color: #ff8000;
+    transition: 0.7s;
+    font-family: 'Roboto Slab', serif;
+    margin-top: 50px;
+}
+
+#welcome .item_list p {
+    font-size: 14px;
+    color: #ff8000;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#welcome .item_list:hover .welcome_icon {
+    background: #ff8000;
+    cursor: pointer;
+}
+
+#welcome .item_list:hover .welcome_icon i {
+    color: #ff8000;
+}
+
+#welcome .item_list:hover h4 {
+    color: #ff8000;
+    cursor: pointer;
+}
+
+#welcome .welcome_icon img {
+    height: 100px;
+    width: 100px;
+    border-radius: 6px;
+    border: 2px solid #ff8000;
+    position: absolute;
+}
+
+/* MARKET SECTION */
+#smarket {
+    background-image: url("https://silverstonesheetmetal.com/wp-content/uploads/2018/04/226085327-sheet-metal-wallpaper.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 200px;
+    border-bottom: 1px solid #bcbaba;
+    margin-top: 20px;
+}
+
+#market-title {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding-bottom: 25px;
+    font-family: 'Roboto Slab', serif !important;
+    color: #222222;
+}
+
+.market_logo img {
+    max-width: 200px;
+    padding-bottom: 20px;
+}
+
+.market_logo img:hover {
+    max-width: 200px;
+    box-shadow: 3px 3px 5px 5px #888888;
+    opacity: 0.6;
+}
+
+#market .market_area {
+    padding-top: 20px;
+}
+
+#market .market_logo {
+    margin: 20px 0;
+}
+
+/* PORTFOLIO SECTION */
+#portfolio {
+    min-height: 600px;
+    padding: 80px 0;
+    padding-top: 100px;
+}
+
+#portfolio .portfolio_title h2 {
+    font-size: 36px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding-bottom: 15px;
+    font-family: 'Roboto Slab', serif;
+    color: #222222;
+}
+
+#portfolio .portfolio_title p {
+    font-size: 16px;
+    color: #393939;
+    padding-bottom: 25px;
+    padding-top: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#product-table tr td {
+    border-collapse: collapse;
+    border: 3.5px solid green;
+    padding: 10px;
+    margin: auto;
+}
+
+#product-table-container {
+    margin: auto;
+    text-align: center;
+}
+
+/* FOOTER STYLES */
+#footer {
+    min-height: 100px;
+    background: #222222;
+    color: #fff;
+}
+
+#footer .container .row .col-md-6 .social_icon i {
+    padding: 0 5px;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    float: right;
+}
+
+#footer .container .row .col-md-6 .social_icon i:hover {
+    color: #ff8000;
+}
+
+#footer .copyright {
+    font-size: 14px;
+}
+
+#footer .designer {
+    font-size: 14px;
+}
+
+#footer .designer:hover {
+    font-size: 14px;
+    color: #ff8000;
+}
+
+#footer .copyright p {
+    text-align: left;
+}
+
+#footer .designer p {
+    text-align: right;
+}
+
+#footer .copyright p,
+#footer .copyright p span a,
+#footer .designer p,
+#footer .designer a {
+    font-size: 14px;
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+    padding-left: 3px;
+}
+
+#footer .copyright p:hover,
+#footer .copyright p span a:hover,
+#footer .designer p,
+#footer .designer a {
+    font-size: 14px;
+    color: #ff8000;
+    font-family: 'Open Sans', sans-serif;
+    padding-left: 3px;
+}
+
+.col-md-4 p {
+    text-align: left;
+    width: 200px;
+}
+
+.col-md-4 p:hover {
+    text-align: left;
+    width: 200px;
+    color: #ff8000;
+}
+
+/* COLLAPSIBLE STYLES */
+.navbar-toggle {
+    border: 1px solid #ff8000;
+    background-color: #fff;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: #ff8000;
+}
+
+.navbar-toggle:hover,
+.navbar-toggle:focus {
+    background-color: #ff8000;
+}
+
+.navbar-toggle:hover .icon-bar,
+.navbar-toggle:focus .icon-bar {
+    background-color: #fff;
+}
+
+[data-toggle="collapse"] {
+    transition: all 0.3s ease;
+}
+
+[data-toggle="collapse"]:hover {
+    color: #ff8000;
+}
+
+.collapse {
+    transition: height 0.35s ease;
+}
+
+/* BACK TO TOP */
+#back-to-top {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 9999;
+    width: 32px;
+    height: 32px;
+    text-align: center;
+    line-height: 30px;
+    background: #ff8000;
+    color: #fff;
+    cursor: pointer;
+    border: 0;
+    text-decoration: none;
+    transition: all 0.5s ease;
+    opacity: 0;
+    display: none;
+}
+
+#back-to-top:hover {
+    color: #fff;
+    border-radius: 50%;
+}
+
+#back-to-top.show {
+    opacity: 1;
+}
+
+.affix {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+    background: #fff;
+    padding-top: 0px;
+}
+
+/* RESPONSIVE GALLERY */
+* {
+    box-sizing: border-box;
+}
+
+#hi {
+    height: 350px;
+    width: 100%;
+    border-radius: 8px;
+}
+
+#fontStuff {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.row {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding: 4px 4px;
+    padding: 10px;
+    margin: auto;
+}
+
+.column {
+    -ms-flex: 25%;
+    flex: 25%;
+    max-width: 25%;
+    padding: 0 4px;
+}
+
+.column img {
+    margin-top: 8px;
+    vertical-align: middle;
+}
+
+.column p {
+    font-family: pirulen;
+}
+
+/* Responsive layout - two columns on tablets */
+@media screen and (max-width: 800px) {
+    .column {
+        -ms-flex: 50%;
+        flex: 50%;
+        max-width: 50%;
+    }
+}
+
+/* Responsive layout - single column on mobile */
+@media screen and (max-width: 600px) {
+    .column {
+        -ms-flex: 100%;
+        flex: 100%;
+        max-width: 100%;
+    }
+}
+
+.clearfix {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding: 4px 4px;
+    padding: 10px;
+    margin: auto;
+}
+
+#engineP {
+    -moz-box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+    width: 40%;
+    text-align: center;
+    float: left;
+    padding-left: 15px;
+}
+
+#enginePic {
+    height: 300px;
+    width: 50%;
+    border: 2px solid #ff8000;
+    border-radius: 6px;
+    margin-left: 30px;
+    display: block;
+}
+
+.caption-container {
+    text-align: center;
+    background-color: black;
+    padding: 2px 16px;
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/**/
+
+.section-wraper {
+    position: relative;
+}
+.section-edit {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    z-index: 1;
+}
+.section-abc {
+    background: rgba(255, 255, 255, 0.68);
+    padding: 2px 5px;
+    font-size: 12px;
+    font-style: italic;
+    display:none;
+}
+.section-edit:hover .section-abc{
+    display:inline;
+}
+.section-edit .post-edit-link {
+    margin: 10px 0;
+    padding: 2px 12px;
+}
+.section-edit .post-edit-link {
+    margin: 3px 0;
+    padding: 2px 12px;
+    font-size: 12px;
+    line-height: 1.45;
+}
+.section-edit .post-edit-link {
+    margin: 10px 0;
+    display: inline-block;
+    background: #E85757 ;
+    color: #fff!important;
+    padding: 2px 12px;
+    border-radius: 3px;
+}
+.recent-blog .entry-header a {
+    font-size: 1.5rem;
+}
+
+.event_img img {
+    width: 440px;
+    height: 279px;
+}
+.event_news_img img {
+    width: 95px;
+    height: 90px;
+}
+
+#market {
+	margin-top:20px; 
+}
+
+#market-place .fw-single-image img {
+    margin: 0 auto;
+}
+
+
+
+/*.contact_us_padding {
+    padding: 80px 0px;
+}*/
+#contact-us .wel_header {
+    padding-top: 0px;
+    padding-bottom: 0;
+}
+
+#contact-us h3 {
+    font-size: 36px;
+    padding-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #222222;
+    font-family: 'Roboto Slab', serif;
+
+}
+
+#contact-us .wel_header h5 {
+    text-align: left;
+    font-size: 22px;
+    font-weight: 400;
+    text-transform: uppercase;
+    padding-bottom: 20px;
+    font-family: 'Roboto Slab', serif;
+    color: #222222;
+    padding-top: 0px
+}
+#contact-us .office_location i {
+    padding-bottom: 15px;
+}
+#contact-us .office_location i span {
+    padding-left: 15px;
+    color: #696969;
+    font-size: 14px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+#contact-us .form-group {
+    margin-bottom: 0;
+}
+.wel_header.contact_us_h5 {
+    margin-left: -15px !important;
+}
+/*input#name,label.input,label.textarea,textarea.form-control {
+    width: 100%;
+}*/
+
+ul.entry-meta {
+    text-align: left;
+}
+.btn-primmary{
+    background-color: #43a906;
+    padding: 10px 30px;
+    font-size: 16px;
+    font-family: 'Roboto Slab', serif;
+    font-weight: 700;
+}
+.btn.focus, .btn:focus, .btn:hover {
+    color: #ffffff;
+}
+#commentform #comment {
+    padding-left: 10px;
+    margin-top: 10px;
+}
+.widget_search .search-form input[type="submit"], .widget_search input[type="submit"] {
+    font-family: 'Roboto Slab', serif;
+    font-weight: 700;
+}
+.widget_search .search-form input[type="search"], .widget_search input[type="search"] {
+    padding: 0 40px;
+}
+.main-content.blog-w.rap,.main-content.container.blog-wrap.single-blog {
+    margin-top: 80px;
+}

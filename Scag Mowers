@@ -1,0 +1,162 @@
+<!DOCTYPE html> 
+<html>
+	<!DOCTYPE html>
+<html lang="en">
+<!--847-509-5100 ext. 8471 Tony-->
+
+
+
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="keywords" content="jacks equipment company, equipment, company, repair, greenfield, ohio, landscaping, small engine, 45123, 45135">
+				<meta name="description" content="Jack's Equipment Company is a leading dealer of Bad Boy Mowers and Construction / Forestry equipment near Greenfield Ohio. Our services include reapir of large construction equipment such as backhoes, dozers, etc.">
+        <title>Jack's Equipment Company and Repair Greenfield Ohio</title>
+
+        <!--    Google Fonts-->
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
+
+        <!--Fontawesom-->
+        <link rel="stylesheet" href="css/font-awesome.min.css">
+
+        <!--Animated CSS-->
+        <link rel="stylesheet" type="text/css" href="css/animate.min.css">
+
+        <!-- Bootstrap -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <!--Bootstrap Carousel-->
+        <link type="text/css" rel="stylesheet" href="css/carousel.css" />
+
+        <link rel="stylesheet" href="css/isotope/style.css">
+
+        <!--Main Stylesheet-->
+        <link href="productPageStyle.css" rel="stylesheet">
+        <!--Responsive Framework-->
+        <link href="css/responsive.css" rel="stylesheet">
+
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+          <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+          <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+    </head>
+
+    <body data-spy="scroll" data-target="#header" style="background-color:#d6dbdf;">
+
+        <!--Start Hedaer Section-->
+        <section id="header" style="background-color:#fdfefe;">
+            <div class="header-area">
+                <div class="top_header">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 zero_mp">
+                                <div class="address">
+                                    <i class="fa fa-home floatleft"></i>
+                                    <p>13201 McWilliams Road Greenfield, OH 45123</p>
+                                </div>
+                            </div>
+                            <!--End of col-md-4-->
+                            <div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 zero_mp">
+                                <div class="phone">
+                                    <i class="fa fa-phone floatleft"></i>
+                                    <p>+ 1-937-981-0575</p>
+                                </div>
+                            </div>
+							<div class="col-lg-4 col-md-4 col-sm-4 col-xs-4 zero_mp">
+								<div class="Title">
+								<h2>Jack's Equipment Co.</h2>
+								</div>
+							</div>
+                            <!--End of col-md-4-->
+                            
+                            <!--End of col-md-4-->
+                        </div>
+                        <!--End of row-->
+                    </div>
+                    <!--End of container-->
+                </div>
+                <!--End of top header-->
+                <div class="header_menu text-center" data-spy="affix" data-offset-top="50" id="nav">
+                    <div class="container">
+                        <nav class="navbar navbar-default zero_mp ">
+                            <!-- Brand and toggle get grouped for better mobile display -->
+                            <div class="navbar-header">
+                                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                </button>
+								<!--Image below is for the logo to left side on top-->
+                                <a class="navbar-brand custom_navbar-brand" href="#"><img src="" alt=""></a>
+                            </div>
+                            <!--End of navbar-header-->
+
+                            <!-- Collect the nav links, forms, and other content for toggling -->
+                            <div class="collapse navbar-collapse zero_mp" id="bs-example-navbar-collapse-1">
+                                <ul class="nav navbar-nav navbar-right main_menu">
+                                    <li><a href="home.html">Home </a></li>
+                                    <li class="active"><a href="Mowers.html">Mowers<span class="sr-only">(current)</span></a></li>
+									
+									 <li><a href="Outdoor Light Equipment.html">Outdoor Light Equipment</a></li>
+                                    <li><a href="Outdoor Heavy Equipment.html">Outdoor Farm Implements</a></li>
+                                    <li><a href="Tractor Line.html">Yanmar Tractors</a></li>
+									<li><a href="Services.html">Services</a></li>
+                                    <li><a href="Contact.html">Contact Us</a></li>
+									<li><a href="https://www.badboymowers.com"><img src="img/newLogo.png" style="width: 80px; padding-left:5px; padding-right:5px"></a></li>
+									
+                                </ul>
+                            </div>
+                            <!-- /.navbar-collapse -->
+                        </nav>
+                        <!--End of nav-->
+                    </div>
+                    <!--End of container-->
+                </div>
+                <!--End of header menu-->
+            </div>
+            <!--end of header area-->
+        </section>
+        <!--End of Hedaer Section-->
+		
+        <!--Start of portfolio-->
+        <section id="portfolio" class="text-center">
+            
+                <div class="portfolio_title">
+                    <h2>Scag Mowers</h2>
+                    <p>Below is a product table listing Scag Mower names, prices, and other relevant information. Many mowers can be placed on specialty order by our dealership. Please feel free to <a href="Contact.html">contact us</a> for more information as needed.</p>
+                </div>
+				<div id="product-table-container">
+					<!--<table id="product-table">
+						<th>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+						</th>
+						<tr>
+						<a href ="img\img1.jpg" width ="400px" height="400px">
+							<td><img src="img\img1.jpg"> <br> <p>Hello there<br>Hi there<br>hey</p></td></a>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+						</tr>
+						<tr>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+						</tr>
+						<tr>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+							<td><img src="img\img1.jpg"> <br> <p>Hello there</p></td>
+						</tr>
+					</table>
+				</div>-->
+				
+				<!-- Header -->

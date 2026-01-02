@@ -1,0 +1,65 @@
+/*
+Mobile-specific styles only
+Base styles are now in style.css
+*/
+
+/* Mobile-specific header adjustments */
+@media (max-width: 768px) {
+    .logotitlenav {
+        width: 100%;
+        text-align: center;
+        float: none;
+        margin-bottom: 10px;
+    }
+
+    .navbar-header {
+        text-align: center;
+    }
+
+    /* Adjust navbar layout for mobile */
+    #header .header_menu .navbar-collapse {
+        background-color: white;
+        border-top: 1px solid #ff8000;
+        margin-top: 10px;
+    }
+
+    /* Stack navigation items vertically */
+    #header .header_menu ul.main_menu {
+        text-align: center;
+        padding-top: 10px;
+    }
+
+    #header .header_menu ul.main_menu li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    /* Adjust address/phone section for mobile */
+    .row div {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    /* Hide or adjust complex layouts on mobile */
+    .col-lg-4, .col-md-4, .col-sm-4, .col-xs-4 {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+    .logotitlenav h2 {
+        font-size: 20px;
+    }
+
+    .jacklogo {
+        height: 40px;
+        width: 40px;
+    }
+
+    #header .top_header .address p,
+    #header .top_header .phone p {
+        font-size: 10px;
+    }
+}
